@@ -1,0 +1,30 @@
+@use '../src/dual-screen' as dual;
+
+:root {
+  font-family: ui-monospace, 'JetBrains Mono', monospace;
+  background: #0f0f12;
+  color: #eee;
+}
+
+body {
+  margin: 0;
+}
+
+.split {
+  display: grid;
+
+  @include dual.split-on-hinge;
+}
+
+section {
+  padding: 2rem;
+}
+
+.state {
+  color: #50fa7b;
+}
+
+pre {
+  font-size: 12px;
+  color: #8be9fd;
+}

@@ -1,0 +1,56 @@
+{
+  "name": "use-dual-screen",
+  "version": "0.1.0",
+  "description": "Detect foldable and dual-screen devices (Surface Duo, Galaxy Fold…) and where the hinge is, in React and SCSS.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jonathan Gaius Kambire",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JonGaius/use-dual-screen.git"
+  },
+  "homepage": "https://github.com/JonGaius/use-dual-screen#readme",
+  "keywords": [
+    "react",
+    "hooks",
+    "foldable",
+    "dual-screen",
+    "surface-duo",
+    "viewport-segments",
+    "responsive"
+  ],
+  "files": [
+    "dist",
+    "src/*.scss"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./dual-screen.scss": "./src/dual-screen.scss"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sass": "^1.108.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
