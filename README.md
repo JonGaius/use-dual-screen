@@ -4,6 +4,8 @@
 
 `use-dual-screen` tells you when the page spans two screens (Surface Duo, Galaxy Fold, Pixel Fold…), how they are arranged, and exactly where the hinge is — in React and in SCSS.
 
+![The demo spanned across two screens (emulated in Chrome): one pane per screen, the hinge drawn where the hook reports it](docs/dual-screen.png)
+
 ```tsx
 import { useDualScreen } from 'use-dual-screen'
 
